@@ -1,0 +1,8 @@
+node_modules
+
+/.cache
+/build
+/release
+.env
+.dev-server.log
+vite/*.timestamp-*.mjs
